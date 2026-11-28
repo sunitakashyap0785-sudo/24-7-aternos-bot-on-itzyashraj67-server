@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Itzyashraj67.aternos.me",
+    "ip": "horizon-smpp.aternos.me",
     "port": 27258,
     "version": "1.20.1",
     "try-creative": false
